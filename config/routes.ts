@@ -67,6 +67,12 @@
 		component: './KTGK',
 	},
 	{
+		path: '/th07',
+		name: 'TH07: Blog cá nhân',
+		icon: 'ReadOutlined',
+		component: './TH07',
+	},
+	{
 		path: '/notification',
 		routes: [
 			{
